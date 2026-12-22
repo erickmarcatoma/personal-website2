@@ -13,6 +13,19 @@
   <script src="script.js" defer></script>
 </head>
 <body>
+  <!-- Shared shapes for the journey timeline -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5"/></filter>
+      <symbol id="platform" viewBox="0 0 140 110">
+        <path d="M14 80 L70 98 L126 80 L126 88 L70 106 L14 88 Z" fill="var(--p-side, #141f31)"/>
+        <path d="M14 88 L70 106 L126 88" fill="none" stroke="var(--p-glow, #38bdf8)" stroke-width="3" opacity=".55" filter="url(#glow)"/>
+        <path d="M14 88 L70 106 L126 88" fill="none" stroke="var(--p-glow, #38bdf8)" stroke-width="1.2" opacity=".8"/>
+        <path d="M14 80 L70 62 L126 80 L70 98 Z" fill="var(--p-top, #2a3a56)"/>
+        <path d="M14 80 L70 62 L126 80" fill="none" stroke="#ffffff" stroke-opacity=".12" stroke-width="1"/>
+      </symbol>
+    </defs>
+  </svg>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="nav">
@@ -149,7 +162,14 @@
       <ol class="timeline">
         <li class="step">
           <div class="step-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg>
+            <svg viewBox="0 0 140 110"><use href="#platform"/>
+              <path d="M48 46 v14 c0 6 44 6 44 0 v-14" fill="#1d2b44"/>
+              <path d="M48 46 v14 c0 6 44 6 44 0 v-14" fill="none" stroke="#38bdf8" stroke-opacity=".5" stroke-width="1.2"/>
+              <path d="M30 38 L70 24 L110 38 L70 52 Z" fill="#2a3a56"/>
+              <path d="M30 38 L70 52 L110 38" fill="none" stroke="#0f1b2d" stroke-width="2"/>
+              <path d="M70 38 L104 42 V58" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="104" cy="60" r="2.5" fill="#38bdf8"/>
+            </svg>
           </div>
           <span class="step-dot" aria-hidden="true"></span>
           <h3>Self-taught</h3>
@@ -157,7 +177,13 @@
         </li>
         <li class="step">
           <div class="step-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M12 3c-3 4-5 6-5 10a5 5 0 0 0 10 0c0-4-2-6-5-10z"/><path d="M12 21v-6"/></svg>
+            <svg viewBox="0 0 140 110"><use href="#platform"/>
+              <path d="M58 30 V24 C58 21 60 20 62 20 H78 C80 20 82 21 82 24 V30" fill="none" stroke="#2a3a56" stroke-width="4" stroke-linecap="round"/>
+              <rect x="36" y="30" width="68" height="44" rx="5" fill="#2a3a56"/>
+              <path d="M36 46 H104" stroke="#0f1b2d" stroke-width="2.5"/>
+              <path d="M38 32 H102" stroke="#ffffff" stroke-opacity=".15" stroke-width="2"/>
+              <rect x="64" y="42" width="12" height="9" rx="2" fill="#38bdf8"/>
+            </svg>
           </div>
           <span class="step-dot" aria-hidden="true"></span>
           <h3>NYC Parks</h3>
@@ -165,7 +191,13 @@
         </li>
         <li class="step">
           <div class="step-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 9l-2 2 2 2M15 9l2 2-2 2M2 20h20"/></svg>
+            <svg viewBox="0 0 140 110"><use href="#platform"/>
+              <path d="M40 20 H100 V60 H40 Z" fill="#1d2b44"/>
+              <path d="M44 24 H96 V56 H44 Z" fill="#0f1b2d"/>
+              <path d="M62 34 L56 40 L62 46 M78 34 L84 40 L78 46 M73 32 L67 48" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M34 62 H106 L114 74 H26 Z" fill="#2a3a56"/>
+              <path d="M60 68 H80" stroke="#0f1b2d" stroke-width="2" stroke-linecap="round"/>
+            </svg>
           </div>
           <span class="step-dot" aria-hidden="true"></span>
           <h3>Pursuit Fellow</h3>
@@ -173,7 +205,13 @@
         </li>
         <li class="step">
           <div class="step-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 20h6"/></svg>
+            <svg viewBox="0 0 140 110"><use href="#platform"/>
+              <path d="M52 18 H88 V34 C88 46 80 54 70 54 C60 54 52 46 52 34 Z" fill="#2a3a56"/>
+              <path d="M52 24 H42 C42 36 48 42 56 42 M88 24 H98 C98 36 92 42 84 42" fill="none" stroke="#2a3a56" stroke-width="4" stroke-linecap="round"/>
+              <path d="M60 24 C60 38 64 46 70 48" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+              <rect x="66" y="54" width="8" height="10" fill="#1d2b44"/>
+              <path d="M56 64 H84 L86 74 H54 Z" fill="#1d2b44"/>
+            </svg>
           </div>
           <span class="step-dot" aria-hidden="true"></span>
           <h3>Open source</h3>
@@ -181,7 +219,14 @@
         </li>
         <li class="step step-next">
           <div class="step-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M12 3c4 2 6 6 6 10l-3 3H9l-3-3c0-4 2-8 6-10z"/><circle cx="12" cy="10" r="2"/><path d="M9 16l-2 5 5-3 5 3-2-5"/></svg>
+            <svg viewBox="0 0 140 110"><use href="#platform"/>
+              <path d="M58 72 C60 80 64 84 70 88 C76 84 80 80 82 72" fill="#7dd3fc" opacity=".8" filter="url(#glow)"/>
+              <path d="M70 8 C84 18 90 34 88 54 L82 66 H58 L52 54 C50 34 56 18 70 8 Z" fill="#3b7bff"/>
+              <path d="M70 8 C78 16 82 28 82 44" fill="none" stroke="#bfdbfe" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+              <path d="M52 50 L40 66 L56 64 Z M88 50 L100 66 L84 64 Z" fill="#1a5cff"/>
+              <circle cx="70" cy="36" r="7" fill="#0f1b2d"/>
+              <circle cx="70" cy="36" r="4" fill="#7dd3fc"/>
+            </svg>
           </div>
           <span class="step-dot" aria-hidden="true"></span>
           <h3>Next</h3>

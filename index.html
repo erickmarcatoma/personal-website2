@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Erick Marcatoma · Full-Stack & AI Engineer</title>
+  <meta name="description" content="Erick Marcatoma is a full-stack and AI engineer in New York, building civic tech that makes public services easier to use.">
+  <meta name="theme-color" content="#050b14">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a class="logo" href="#top" aria-label="Erick Marcatoma, home">
+      <span class="logo-mark" aria-hidden="true">&lt;/&gt;</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- 1. Hero -->
+    <section id="top" class="hero panel" aria-labelledby="hero-title">
+      <div class="hero-skyline" aria-hidden="true"></div>
+      <div class="hero-text">
+        <p class="eyebrow">Full-stack &amp; AI engineer · New York</p>
+        <h1 id="hero-title">Hi, I'm <span class="gradient-text">Erick Marcatoma</span>.</h1>
+        <p class="lead">I build software that makes public services easier to use, from tenant tools to AI agents and data dashboards.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">See my work</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="portrait" role="img" aria-label="Photo of Erick Marcatoma (placeholder)">
+          <!-- TODO: replace with <img src="assets/erick.jpg" alt="Erick Marcatoma"> -->
+          <span aria-hidden="true">EM</span>
+        </div>
+        <ul class="skill-grid" aria-label="What I work on">
+          <li class="skill-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 9l-2 2 2 2M15 9l2 2-2 2M2 20h20"/></svg>
+            <span>Full-stack apps</span>
+          </li>
+          <li class="skill-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V14M10 20V10M16 20V6M22 4l-6 2"/><path d="M3 20h19"/></svg>
+            <span>Data &amp; analytics</span>
+          </li>
+          <li class="skill-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="M12 5v14"/><circle cx="12" cy="12" r="3"/><path d="M2 9h3v6H2M22 9h-3v6h3"/></svg>
+            <span>Sports analytics</span>
+          </li>
+          <li class="skill-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 20h6"/></svg>
+            <span>AI agents</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 2. Projects -->
+    <section id="projects" class="panel" aria-labelledby="projects-title">
+      <p class="eyebrow">Selected work</p>
+      <h2 id="projects-title">Projects</h2>
+
+      <ul class="project-stage">
+        <li class="project tilt">
+          <div class="screen screen-map" aria-hidden="true">
+            <span class="pin pin-1"></span><span class="pin pin-2"></span><span class="pin pin-3"></span>
+          </div>
+          <div class="project-body">
+            <h3>TenantTrack NYC</h3>
+            <p>Bilingual web app that shows NYC tenants open housing violations, flags overdue repairs, and drafts letters to landlords with an AI assistant.</p>
+            <ul class="tags"><li>FastAPI</li><li>HTMX</li><li>Gemini</li><li>NYC Open Data</li></ul>
+            <p class="links">
+              <a href="https://tenanttrack-nyc.vercel.app/">Live site</a>
+              <a href="https://github.com/erickmarcatoma/tenanttrack-nyc">Code</a>
+            </p>
+          </div>
+        </li>
+
+        <li class="project tilt">
+          <div class="screen screen-chart" aria-hidden="true">
+            <span style="--h:40%"></span><span style="--h:65%"></span><span style="--h:50%"></span><span style="--h:85%"></span><span style="--h:70%"></span>
+            <i class="donut"></i>
+          </div>
+          <div class="project-body">
+            <h3>PitchIQ</h3>
+            <p>Soccer match prediction and analytics dashboard.</p>
+            <ul class="tags"><li>Python</li><li>Data</li><li>Dashboards</li></ul>
+            <p class="links">
+              <a href="https://github.com/erickmarcatoma/pitchiq-analytics">Code</a>
+            </p>
+          </div>
+        </li>
+
+        <li class="project tilt">
+          <div class="screen screen-agent" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="project-body">
+            <h3>NYC Incident Intelligence Agent</h3>
+            <p>AI agent that works with NYC incident data.</p>
+            <ul class="tags"><li>AI agents</li><li>Python</li></ul>
+            <p class="links">
+              <a href="https://github.com/erickmarcatoma/nyc-incident-intelligence-agent">Code</a>
+            </p>
+          </div>
+        </li>
+
+        <li class="project tilt">
+          <div class="screen screen-audio" aria-hidden="true">
+            <i class="disc"></i>
+            <span style="--h:30%"></span><span style="--h:70%"></span><span style="--h:45%"></span><span style="--h:90%"></span><span style="--h:55%"></span><span style="--h:35%"></span>
+          </div>
+          <div class="project-body">
+            <h3>Beatz</h3>
+            <p>Web music player. Team project I contributed to.</p>
+            <ul class="tags"><li>JavaScript</li><li>Team</li></ul>
+            <p class="links">
+              <a href="https://github.com/abheeshudhungana-source/beatz-web-player">Code</a>
+            </p>
+          </div>
+        </li>
+      </ul>
+
+      <p class="oss">
+        <strong>Open source:</strong> contributed a Spanish translation to OpenTelemetry
+        (<a href="https://github.com/open-telemetry/opentelemetry.io/pull/13055">PR #13055</a>).
+      </p>
+    </section>
+
+    <!-- 3. Journey -->
+    <section id="journey" class="panel" aria-labelledby="journey-title">
+      <p class="eyebrow">How I got here</p>
+      <h2 id="journey-title">My journey</h2>
+
+      <ol class="timeline">
+        <li class="step">
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg>
+          </div>
+          <h3>Self-taught</h3>
+          <p>Learned Python, JavaScript and C++ in my free time.</p>
+        </li>
+        <li class="step">
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="14" cy="4" r="2"/><path d="M9 21l3-7 3 3v4M12 14l-1-5 4 2 3-1M8 10l3-1"/></svg>
+          </div>
+          <h3>NYC Parks</h3>
+          <p>Seasonal maintenance work for the city's parks.</p>
+        </li>
+        <li class="step">
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 9l-2 2 2 2M15 9l2 2-2 2M2 20h20"/></svg>
+          </div>
+          <h3>Pursuit Fellow</h3>
+          <p>Building full-stack and AI projects in Pursuit's engineering program.</p>
+        </li>
+        <li class="step">
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 12h18"/></svg>
+          </div>
+          <h3>Open source</h3>
+          <p>Contributing to projects like OpenTelemetry and Excalidraw.</p>
+        </li>
+        <li class="step step-next">
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3c4 2 6 6 6 10l-3 3H9l-3-3c0-4 2-8 6-10z"/><circle cx="12" cy="10" r="2"/><path d="M9 16l-2 5 5-3 5 3-2-5"/></svg>
+          </div>
+          <h3>Next</h3>
+          <p>Full-stack or AI engineer making public services easier to use.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 4. Contact -->
+    <section id="contact" class="panel contact" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow">Let's talk</p>
+        <h2 id="contact-title">Get in touch</h2>
+        <p class="lead">Open to full-stack and AI engineering roles, and to collaborating on civic tech.</p>
+        <ul class="socials">
+          <li>
+            <!-- TODO: add your email -->
+            <a class="social" href="#contact" data-email-link>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              <span>Email</span>
+            </a>
+          </li>
+          <li>
+            <!-- TODO: add your LinkedIn URL -->
+            <a class="social" href="#contact" data-linkedin-link>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </li>
+          <li>
+            <a class="social" href="https://github.com/erickmarcatoma">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+              <span>GitHub</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <form class="contact-form" id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button class="btn btn-primary" type="submit">
+          Send message
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg>
+        </button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year">2026</span> Erick Marcatoma · Built from scratch with HTML, CSS and JavaScript.</p>
+  </footer>
+</body>
+</html>

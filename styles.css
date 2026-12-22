@@ -223,19 +223,11 @@ h3 { font-size: 1.15rem; }
 /* ---------- Contact ---------- */
 .contact { display: grid; grid-template-columns: .9fr 1fr 1.15fr; gap: clamp(1.5rem, 3vw, 2.5rem); align-items: start; }
 .city {
-  align-self: stretch; min-height: 320px; border-radius: 12px; position: relative; overflow: hidden;
-  background: linear-gradient(180deg, #a9bdd6, #dbe5f0 70%);
+  align-self: stretch; min-height: 340px; border-radius: 12px; overflow: hidden;
+  box-shadow: 0 14px 30px rgba(15, 27, 45, 0.18);
 }
-.tower {
-  position: absolute; bottom: 0;
-  background:
-    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.18) 0 2px, transparent 2px 14px),
-    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.12) 0 2px, transparent 2px 12px),
-    linear-gradient(100deg, #1d3557, #0f1b2d 60%, #2a4a78);
-}
-.t1 { left: 8%; width: 34%; height: 78%; clip-path: polygon(0 8%, 100% 0, 100% 100%, 0 100%); }
-.t2 { left: 46%; width: 30%; height: 95%; clip-path: polygon(0 0, 100% 6%, 100% 100%, 0 100%); }
-.t3 { left: 78%; width: 26%; height: 62%; }
+.city svg, .city img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.city svg, .step-icon svg { stroke: none; }
 
 .socials { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: .6rem; }
 .social {
@@ -243,11 +235,13 @@ h3 { font-size: 1.15rem; }
   color: var(--navy); text-decoration: none; font-weight: 500;
 }
 .social svg {
-  width: 46px; height: 46px; padding: 11px; border-radius: 10px;
-  color: var(--blue); background: var(--panel-2); border: 1px solid var(--line);
-  transition: background .2s, color .2s;
+  width: 52px; height: 52px; padding: 13px; border-radius: 12px; flex-shrink: 0;
+  color: var(--blue); background: #fff; border: 1px solid var(--line);
+  box-shadow: 0 6px 16px rgba(15, 27, 45, 0.12);
+  transition: transform .2s, box-shadow .2s;
 }
-a.social:hover svg { background: var(--blue); color: #fff; }
+.icon-fill { fill: currentColor; stroke: none; }
+a.social:hover svg { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(26, 92, 255, 0.25); }
 
 .contact-form {
   display: grid; gap: .45rem; padding: 1.5rem; border-radius: 12px;
